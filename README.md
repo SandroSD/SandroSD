@@ -46,5 +46,6 @@ I write short, practical posts with small examples you can run in one command.
 5. [Jobs that run twice: idempotency keys in Node.js](https://blog.sandrodezerio.dev/idempotency-keys-node-jobs/)
 6. [Jobs that survive a crash: Node.js and BullMQ](https://blog.sandrodezerio.dev/node-job-queue-redis-bullmq/)
 7. [Failed jobs in Node.js: dead-letter handling with BullMQ](https://blog.sandrodezerio.dev/node-failed-jobs-dead-letter-bullmq/)
+8. [Structured logs and correlation IDs for Node.js job queues](https://blog.sandrodezerio.dev/node-job-queue-structured-logs-correlation-id/)
 
 More parts are on the way. Posts are published on the [blog](https://blog.sandrodezerio.dev) and mirrored on [dev.to](https://dev.to/sandrosd).
