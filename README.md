@@ -11,11 +11,11 @@
 
 ## About
 
-Nine years building web products, mostly in JavaScript and TypeScript. I work as a full-stack engineer on a global retail e-commerce platform: React and Next.js on the front, Node and GraphQL on AWS behind it. Until April I also worked as a contractor on fintech backends at Qubika, building NestJS microservices.
+Nine years building web products end to end in TypeScript and JavaScript. Right now I'm a full-stack engineer at Xebia, on a global retail e-commerce platform: React and Next.js on the front, Node.js and GraphQL on AWS behind it. Before that, at Distillery, I worked mostly on backends across three client projects: a NestJS + GraphQL API on MongoDB, a migration to AWS Lambda with Amplify and DynamoDB, and an event-driven AWS SAM system with SQS and EventBridge.
 
-The thread through most of this work is reliability. Third-party APIs, queues and AI steps fail in predictable ways, and I like designing systems that expect it: retries with backoff, idempotency, dead-letter queues, structured logs.
+Lately I've been going deeper on reliability: what happens when third-party APIs, queues and background jobs fail, and how to design for it with retries with backoff, idempotency, dead-letter queues and structured logs. I write about it as I learn (see Writing below).
 
-I also review code, mentor teammates, and I am working toward a tech lead role. Based in Buenos Aires, Argentina. Open to senior and lead full-stack roles, remote.
+I also review code, mentor teammates and run technical interviews, and I'm working toward a tech lead role. Based in Buenos Aires, Argentina. Open to senior full-stack roles, remote.
 
 ## Now learning: Blockchain Development
 
