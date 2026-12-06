@@ -48,5 +48,6 @@ I write short, practical posts with small examples you can run in one command.
 7. [Failed jobs in Node.js: dead-letter handling with BullMQ](https://blog.sandrodezerio.dev/node-failed-jobs-dead-letter-bullmq/)
 8. [Structured logs and correlation IDs for Node.js job queues](https://blog.sandrodezerio.dev/node-job-queue-structured-logs-correlation-id/)
 9. [Rate-limited, delayed, and scheduled jobs in Node.js](https://blog.sandrodezerio.dev/node-job-queue-rate-limit-delayed-scheduled/)
+10. [Adding an LLM step to a Node.js job queue](https://blog.sandrodezerio.dev/node-job-queue-llm-step-validation-cost-checkpoints/)
 
 More parts are on the way. Posts are published on the [blog](https://blog.sandrodezerio.dev) and mirrored on [dev.to](https://dev.to/sandrosd).
