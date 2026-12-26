@@ -30,7 +30,7 @@ On-chain code handles value directly, so the habits I already rely on matter eve
 ## Stack
 
 <p align="center">
-  <img src="assets/stack.svg?v=3" alt="Technology stack: languages, backend, frontend, databases, cloud, messaging and cache, tools, AI tooling, and what I am currently learning (Rust and Solana)." width="100%">
+  <img src="assets/stack.svg?v=4" alt="Technology stack: languages, backend, frontend, databases, cloud, messaging and cache, tools, AI tooling, and what I am currently learning (Rust and Solana)." width="100%">
 </p>
 
 ## Writing
