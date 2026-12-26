@@ -11,7 +11,7 @@
 
 ## About
 
-Nine years building web products end to end in TypeScript and JavaScript. Right now I'm a full-stack engineer at Xebia, on a global retail e-commerce platform: React and Next.js on the front, Node.js and GraphQL on AWS behind it. Before that, at Distillery, I worked mostly on backends across three client projects: a NestJS + GraphQL API on MongoDB, a migration to AWS Lambda with Amplify and DynamoDB, and an event-driven AWS SAM system with SQS and EventBridge.
+Nine years building web products end to end in TypeScript and JavaScript. Right now I'm a full-stack contract engineer at Xebia, working for a global apparel brand on its e-commerce storefront in Vue and Nuxt, which is moving to a headless commerce platform. Until mid-2026 I worked on their internal product planning tool with React, GraphQL, PostgreSQL and AWS. Before that, at Distillery, I worked mostly on backends across three client projects: a NestJS + GraphQL API on MongoDB, a migration to AWS Lambda with Amplify and DynamoDB, and an event-driven AWS SAM system with SQS and EventBridge.
 
 Lately I've been going deeper on reliability: what happens when third-party APIs, queues and background jobs fail, and how to design for it with retries with backoff, idempotency, dead-letter queues and structured logs. I write about it as I learn (see Writing below).
 
