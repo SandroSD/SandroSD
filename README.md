@@ -52,4 +52,9 @@ I write short, practical posts with small examples you can run in one command.
 
 Bonus: [12 things to check before shipping a background job](https://blog.sandrodezerio.dev/bullmq-production-checklist/)
 
+**Postgres Under Pressure** (in progress, [code](https://github.com/SandroSD/postgres-under-pressure))
+
+1. [Postgres connection limit: why a second worker breaks jobs](https://blog.sandrodezerio.dev/postgres-connection-limit-node/)
+2. [Same code, opposite advice: sizing a Postgres pool](https://blog.sandrodezerio.dev/postgres-connection-pool-size/)
+
 Posts are published on the [blog](https://blog.sandrodezerio.dev) and mirrored on [dev.to](https://dev.to/sandrosd).
